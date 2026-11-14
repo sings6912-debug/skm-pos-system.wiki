@@ -1,5 +1,6 @@
 
 <img width="256" height="256" alt="logo" src="https://github.com/user-attachments/assets/b6b43941-43dc-4da4-ac67-4b9818ca65cc" />
+
 # 🏪 Welcome to SKM POS System & ERP Wiki!
 
 **SKM POS System** គឺជាប្រព័ន្ធគ្រប់គ្រងការលក់ និង ERP ដែលដំណើរការលើ Web-based ផ្តល់ភាពងាយស្រួលក្នុងការគ្រប់គ្រងការបញ្ជាទិញ វិក្កយបត្រ និងទិន្នន័យ។
