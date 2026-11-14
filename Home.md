@@ -20,6 +20,7 @@
 
 ## 🚀 របៀបប្រើប្រាស់ (Getting Started)
 ១. ទាញយកកូដ ឬ Clone Repository នេះ។
+
 ២. បើកឯកសារនៅលើ Web Browser ណាមួយជាការស្រេច។
 
 ---
